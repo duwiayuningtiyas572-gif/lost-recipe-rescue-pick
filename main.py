@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lost Recipe Rescue: the whole pick, exactly as the door opened."""
+"""Lost Recipe Rescue: the bet said Seller Promo Pack, the human opened the soup."""
 
 import os
 from pathlib import Path
